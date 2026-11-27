@@ -41,10 +41,10 @@ Research in GammaFlow
 | Project | What it does |
 | --- | --- |
 | [GammaFlow](https://github.com/KyunSC/azure-market-data) | Ingests index-futures data, calculates gamma exposure, and explores short-horizon prediction with PyTorch and scikit-learn. Built with Azure Functions, PostgreSQL, Spring Boot, and Next.js. |
+| [F1 Predictions](https://github.com/KyunSC/F1Predictions) | Predicts relative race pace for 2026 F1 sessions from qualifying and earlier race data, using FastF1 and OpenF1. Compares a Ridge regression baseline against CatBoost, Gaussian processes, and rating systems like TrueSkill, with walk-forward validation. A Next.js dashboard shows live timing, a track map, and pit-stop rejoin projections. |
 | [CrowdCheck](https://github.com/KyunSC/crowd-check) | Tracks crowd levels at McGill locations with an Angular frontend and a C#/.NET API backed by PostgreSQL. |
 | [Ideal Gas Law Simulator](https://github.com/KyunSC/ideal-gas-law-simulator) | Interactive Java simulation for exploring how changing physical variables affects an ideal gas. |
 | [Portfolio](https://github.com/KyunSC/my_portfolio) | My personal website, built with TypeScript and modern web tools. |
-
 ## 📫 Let's Connect
 
 <p align="center">
