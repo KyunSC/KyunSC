@@ -6,7 +6,7 @@
   </a>
 </p>
 
-I build full-stack applications, real-time data systems, and tools that turn messy inputs into useful products. Lately, I've been working on artwork previews and image pipelines at Galerie L'Original and exploring software engineering for financial markets.
+
 
 ## 🛠️ Tech Stack
 
